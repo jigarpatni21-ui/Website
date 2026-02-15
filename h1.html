@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attractive Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f0f2f5;
+            color: #333;
+        }
+        nav {
+            width: 100%;
+            background: #582b7c;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        nav .logo {
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 400;
+            transition: .3s;
+        }
+
+        nav ul li a:hover {
+            opacity: 0.7;
+        }
+        .hero {
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://tse4.mm.bing.net/th/id/OIP.nhRetqR41ki3qHSLr8H2MAHaE7?w=256&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 600;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 20px 0;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            background: #f3126c;
+            color: white;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .hero button:hover {
+            background: #2563eb;
+        }
+
+        /* Features */
+        .features {
+            padding: 60px 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background: #111827;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MyWebsite</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>Welcome to My Website</h1>
+            <p>Create modern, responsive and beautiful websites easily
+            </p>
+            <button>Get Started</button>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <h3>Fast </h3>
+                <p>Super-fast loading website with optimized content.
+                </p>
+        </div>
+
+        <div class="card">
+            <h3>Responsive </h3>
+            <p>Looks great on all screens: mobile, tablet, laptop.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Modern UI</h3>
+        <p>Clean and professional design to attract visitors. 
+        </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 MyWebsite | All rights reserved
+    </footer>
+
+</body>
+</html>
+
+
+
